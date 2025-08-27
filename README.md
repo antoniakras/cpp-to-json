@@ -14,7 +14,7 @@ Designed with modularity and efficiency in mind, it highlights practical usage o
 
 
 ## 📂 Features  
-- - **Serialization of STL containers**  
+- **Serialization of STL containers**  
   - Supports `std::map`, `std::vector`, arrays, and nested combinations.  
 - **Recursive handling of complex structures**  
   - Converts deeply nested containers to valid JSON.  
@@ -37,7 +37,7 @@ Designed with modularity and efficiency in mind, it highlights practical usage o
    ./run
 
 
-2.Example output:
+2. Example output:
 ```bash
 {
   "name": "Alice",
